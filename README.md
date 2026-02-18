@@ -33,7 +33,7 @@ many math competitions
 • Flexible and reliable – willing to put in extra eﬀort to meet deadlines
 
 FUN FACT  
-I am intersted in nearly everything and I have many hobbys like snowboarding, playing music instruments
+I am intersted in nearly everything and I have many hobbys like snowboarding, playing music instruments, reading, running, playing xbox, coding
 
 <!--
 **SangchGov/SangchGov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
